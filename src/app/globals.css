@@ -1,0 +1,393 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* @theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+} */
+
+/* @media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+} */
+
+html,
+body {
+  font-family: "Pretendard", sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  transition: inherit;
+  transition: initial;
+  transition: unset;
+  transition: all 2s ease-out;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul,
+ol {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+blockquote,
+dl,
+dd,
+figure {
+  margin: 0;
+}
+
+fieldset {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+::-webkit-input-placeholder {
+  color: #999;
+}
+
+:-ms-input-placeholder {
+  color: #999;
+}
+
+::-ms-input-placeholder {
+  color: #999;
+}
+
+/* ============================================================
+   컬러 팔레트
+   - 컴포넌트는 brand-100 ~ brand-950 만 사용 (숫자가 클수록 어두움)
+   - <html data-palette="..."> 값에 따라 실제 색이 바뀜
+   - 팔레트 추가: 아래에 [data-palette="이름"] 블록 + palettes.js 에 항목 추가
+   - text-brand-on: 버튼 등 brand-600 배경 위 글자색
+   ============================================================ */
+
+/* 팔레트 1: 그레이 (기본값) */
+/* brand-on: brand-600 배경 위 글자색 (기본 흰색, 팔레트별로 덮어쓰기) */
+:root {
+  --brand-on: #ffffff;
+}
+
+:root,
+[data-palette="gray"] {
+  --brand-100: #dedede;
+  --brand-200: #cdcdcd;
+  --brand-300: #bbbbbb;
+  --brand-400: #9a9a9a;
+  --brand-500: #7a7a7a;
+  --brand-600: #5c5c5c;
+  --brand-700: #3f3f3f;
+  --brand-800: #242424;
+  --brand-900: #181818;
+  --brand-950: #0c0c0c;
+}
+
+/* 팔레트 2: 틸 */
+[data-palette="teal"] {
+  --brand-100: #e6fcf5;
+  --brand-200: #c3fae8;
+  --brand-300: #96f2d7;
+  --brand-400: #63e6be;
+  --brand-500: #38d9a9;
+  --brand-600: #20c997;
+  --brand-700: #12b886;
+  --brand-800: #0ca678;
+  --brand-900: #099268;
+  --brand-950: #087f5b;
+}
+
+/* 팔레트 3: 인디고 */
+[data-palette="indigo"] {
+  --brand-100: #edf2ff;
+  --brand-200: #dbe4ff;
+  --brand-300: #bac8ff;
+  --brand-400: #91a7ff;
+  --brand-500: #748ffc;
+  --brand-600: #5c7cfa;
+  --brand-700: #4c6ef5;
+  --brand-800: #4263eb;
+  --brand-900: #3b5bdb;
+  --brand-950: #364fc7;
+}
+
+/* 팔레트 4: 그린 */
+[data-palette="green"] {
+  --brand-100: #ebfbee;
+  --brand-200: #d3f9d8;
+  --brand-300: #b2f2bb;
+  --brand-400: #8ce99a;
+  --brand-500: #69db7c;
+  --brand-600: #51cf66;
+  --brand-700: #40c057;
+  --brand-800: #37b24d;
+  --brand-900: #2f9e44;
+  --brand-950: #2b8a3e;
+}
+
+/* 팔레트 5: 로즈 블루 (2색 조합)
+   - 밝은 단계(100~300): 핑크 #ffdfde 계열 → 카드·아코디언 같은 면
+   - 400: 핑크와 블루 사이 중간색 → 테두리
+   - 어두운 단계(500~950): 블루 #6a7ba2 계열 → 버튼·텍스트 */
+[data-palette="rose-blue"] {
+  --brand-100: #ffdfde;
+  --brand-200: #f6c9cb;
+  --brand-300: #e6b7bd;
+  --brand-400: #b7b4c8;
+  --brand-500: #8a98bb;
+  --brand-600: #6a7ba2;
+  --brand-700: #586890;
+  --brand-800: #46547a;
+  --brand-900: #354062;
+  --brand-950: #262e48;
+}
+
+/* 팔레트 6: 라임 그레이 (2색 조합)
+   라임 #d6ed17 면 + 그레이 #606060 버튼·텍스트 */
+[data-palette="lime-gray"] {
+  --brand-100: #d6ed17;
+  --brand-200: #c9df12;
+  --brand-300: #b5c916;
+  --brand-400: #9aa33c;
+  --brand-500: #7c7f66;
+  --brand-600: #606060;
+  --brand-700: #505050;
+  --brand-800: #404040;
+  --brand-900: #303030;
+  --brand-950: #1f1f1f;
+}
+
+/* 팔레트 7: 네이비 옐로 (2색 조합)
+   네이비 #101820 면 + 옐로 #fee715 버튼·텍스트
+   ※ 면이 어두운 반전 팔레트: 숫자가 클수록 "면과 대비가 커지는" 순서 (밝아짐) */
+[data-palette="navy-yellow"] {
+  --brand-100: #101820;
+  --brand-200: #1b2530;
+  --brand-300: #283442;
+  --brand-400: #6b6a3a;
+  --brand-500: #c9b616;
+  --brand-600: #fee715;
+  --brand-700: #fde93a;
+  --brand-800: #fdec5c;
+  --brand-900: #fef07e;
+  --brand-950: #fff5a8;
+  --brand-on: #101820;
+}
+
+/* 팔레트 8: 테라코타 시안 (2색 조합)
+   테라코타 #b1624e 면 + 시안 #5cc8d7 버튼·텍스트
+   ※ 반전 팔레트: 숫자가 클수록 "면과 대비가 커지는" 순서 (밝아짐) */
+[data-palette="terracotta-cyan"] {
+  --brand-100: #b1624e;
+  --brand-200: #a35846;
+  --brand-300: #924d3d;
+  --brand-400: #869592;
+  --brand-500: #4fb3c2;
+  --brand-600: #5cc8d7;
+  --brand-700: #75d2df;
+  --brand-800: #8fdbe6;
+  --brand-900: #a9e4ec;
+  --brand-950: #c4edf2;
+}
+
+/* 팔레트 9: 차콜 코랄 (2색 조합)
+   차콜 #2d2926 면 + 코랄 #ed6f63 버튼·텍스트
+   ※ 반전 팔레트: 숫자가 클수록 "면과 대비가 커지는" 순서 (밝아짐) */
+[data-palette="charcoal-coral"] {
+  --brand-100: #2d2926;
+  --brand-200: #38332f;
+  --brand-300: #46403b;
+  --brand-400: #8d5047;
+  --brand-500: #d9645a;
+  --brand-600: #ed6f63;
+  --brand-700: #f08479;
+  --brand-800: #f39a91;
+  --brand-900: #f6b0a9;
+  --brand-950: #f9c7c2;
+}
+
+/* 팔레트 10: 라임 퍼플 (2색 조합)
+   라임 #ccf381 면 + 퍼플 #4831d4 버튼·텍스트 */
+[data-palette="lime-purple"] {
+  --brand-100: #ccf381;
+  --brand-200: #bde66f;
+  --brand-300: #a9d45e;
+  --brand-400: #8a92aa;
+  --brand-500: #5c45dc;
+  --brand-600: #4831d4;
+  --brand-700: #3d28b8;
+  --brand-800: #32209a;
+  --brand-900: #27197a;
+  --brand-950: #1c125a;
+}
+
+@theme inline {
+  --color-brand-100: var(--brand-100);
+  --color-brand-200: var(--brand-200);
+  --color-brand-300: var(--brand-300);
+  --color-brand-400: var(--brand-400);
+  --color-brand-500: var(--brand-500);
+  --color-brand-600: var(--brand-600);
+  --color-brand-700: var(--brand-700);
+  --color-brand-800: var(--brand-800);
+  --color-brand-900: var(--brand-900);
+  --color-brand-950: var(--brand-950);
+  --color-brand-on: var(--brand-on);
+}
+
+@theme inline {
+  --font-heading: var(--font-sans);
+  --font-sans: var(--font-sans);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.87 0 0);
+  --chart-2: oklch(0.556 0 0);
+  --chart-3: oklch(0.439 0 0);
+  --chart-4: oklch(0.371 0 0);
+  --chart-5: oklch(0.269 0 0);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  html {
+    @apply font-sans;
+  }
+}
