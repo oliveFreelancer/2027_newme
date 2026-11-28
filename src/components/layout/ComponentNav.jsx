@@ -43,7 +43,9 @@ export default function ComponentNav() {
                   {labelKo && <span>{labelKo}</span>}
                   <span
                     className={
-                      labelKo ? "whitespace-nowrap text-xs text-neutral-500" : undefined
+                      labelKo
+                        ? "whitespace-nowrap text-xs text-neutral-500"
+                        : undefined
                     }
                   >
                     {label}

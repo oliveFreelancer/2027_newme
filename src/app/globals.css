@@ -391,3 +391,11 @@ fieldset {
     @apply font-sans;
   }
 }
+
+/* custom */
+
+@property --gradient-angle {
+  syntax: "<angle>";
+  initial-value: 135deg;
+  inherits: false;
+}

@@ -124,13 +124,7 @@ export default function Page() {
               href="/sample1"
               className="block text-xl font-bold tracking-tight flex items-center gap-2"
             >
-              <svg
-                width="40"
-                height="40"
-                viewBox="0 0 20 20"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
+              <svg width="28" height="28" viewBox="0 0 20 20" fill="none">
                 <path
                   d="M19.9611 5.27485C19.9611 5.27485 19.95 5.23043 19.9389 5.20822C19.9167 5.13604 19.8889 5.06941 19.85 5.00833C19.8389 4.99167 19.8333 4.97501 19.8222 4.95836C19.7722 4.88062 19.7167 4.81399 19.6556 4.75291C19.6389 4.73626 19.6222 4.72515 19.6056 4.71405C19.55 4.66408 19.4889 4.62521 19.4222 4.58634C19.4111 4.58079 19.4 4.56968 19.3889 4.56413L10.4944 0.116602C10.1833 -0.0388673 9.81667 -0.0388673 9.50556 0.116602L0.611111 4.55858C0.611111 4.55858 0.588889 4.57524 0.577778 4.58079C0.511111 4.61966 0.45 4.65852 0.394444 4.70849C0.377778 4.7196 0.361111 4.73071 0.35 4.74736C0.283333 4.80844 0.227778 4.87507 0.177778 4.9528C0.166667 4.96946 0.161111 4.98612 0.15 5.00278C0.111111 5.06385 0.0833333 5.13048 0.0611111 5.20266C0.0555556 5.22487 0.0444444 5.24708 0.0388889 5.26929C0.0166667 5.35813 0 5.44697 0 5.54692V14.4475C0 14.864 0.238889 15.2471 0.611111 15.4359L9.50556 19.8778C9.50556 19.8778 9.52222 19.8834 9.53333 19.889C9.58333 19.9112 9.63889 19.9334 9.7 19.95C9.72222 19.9556 9.73889 19.9667 9.76111 19.9722C9.83889 19.9889 9.91667 20 10 20C10.0833 20 10.1611 19.9889 10.2389 19.9722C10.2611 19.9722 10.2833 19.9611 10.3 19.95C10.3556 19.9334 10.4111 19.9167 10.4667 19.889C10.4778 19.889 10.4833 19.8834 10.4944 19.8778L19.3889 15.4359C19.7667 15.2471 20 14.864 20 14.4475V5.55247C20 5.45808 19.9833 5.36369 19.9611 5.2804V5.27485ZM10 2.34314L16.4167 5.55247L10 8.7618L3.58333 5.55247L10 2.34314ZM2.21667 7.34037L8.89445 10.6774V17.1016L2.21667 13.7646V7.34037ZM11.1111 17.1016V10.6774L17.7889 7.34037V13.7646L11.1111 17.1016Z"
                   fill="url(#paint0_linear_159_2)"
@@ -150,7 +144,7 @@ export default function Page() {
                   </linearGradient>
                 </defs>
               </svg>
-              <h1 className="text-3xl">NOVA</h1>
+              <h1 className="text-2xl">NOVA</h1>
             </a>
           </h1>
 
@@ -395,13 +389,7 @@ export default function Page() {
               href="/sample1"
               className="font-bold tracking-tight flex items-center gap-1"
             >
-              <svg
-                width="20"
-                height="20"
-                viewBox="0 0 20 20"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
                 <path
                   d="M19.9611 5.27485C19.9611 5.27485 19.95 5.23043 19.9389 5.20822C19.9167 5.13604 19.8889 5.06941 19.85 5.00833C19.8389 4.99167 19.8333 4.97501 19.8222 4.95836C19.7722 4.88062 19.7167 4.81399 19.6556 4.75291C19.6389 4.73626 19.6222 4.72515 19.6056 4.71405C19.55 4.66408 19.4889 4.62521 19.4222 4.58634C19.4111 4.58079 19.4 4.56968 19.3889 4.56413L10.4944 0.116602C10.1833 -0.0388673 9.81667 -0.0388673 9.50556 0.116602L0.611111 4.55858C0.611111 4.55858 0.588889 4.57524 0.577778 4.58079C0.511111 4.61966 0.45 4.65852 0.394444 4.70849C0.377778 4.7196 0.361111 4.73071 0.35 4.74736C0.283333 4.80844 0.227778 4.87507 0.177778 4.9528C0.166667 4.96946 0.161111 4.98612 0.15 5.00278C0.111111 5.06385 0.0833333 5.13048 0.0611111 5.20266C0.0555556 5.22487 0.0444444 5.24708 0.0388889 5.26929C0.0166667 5.35813 0 5.44697 0 5.54692V14.4475C0 14.864 0.238889 15.2471 0.611111 15.4359L9.50556 19.8778C9.50556 19.8778 9.52222 19.8834 9.53333 19.889C9.58333 19.9112 9.63889 19.9334 9.7 19.95C9.72222 19.9556 9.73889 19.9667 9.76111 19.9722C9.83889 19.9889 9.91667 20 10 20C10.0833 20 10.1611 19.9889 10.2389 19.9722C10.2611 19.9722 10.2833 19.9611 10.3 19.95C10.3556 19.9334 10.4111 19.9167 10.4667 19.889C10.4778 19.889 10.4833 19.8834 10.4944 19.8778L19.3889 15.4359C19.7667 15.2471 20 14.864 20 14.4475V5.55247C20 5.45808 19.9833 5.36369 19.9611 5.2804V5.27485ZM10 2.34314L16.4167 5.55247L10 8.7618L3.58333 5.55247L10 2.34314ZM2.21667 7.34037L8.89445 10.6774V17.1016L2.21667 13.7646V7.34037ZM11.1111 17.1016V10.6774L17.7889 7.34037V13.7646L11.1111 17.1016Z"
                   fill="url(#paint0_linear_159_2)"
@@ -797,7 +785,7 @@ export default function Page() {
               >
                 통합 디지털 혁신 파트너, IT-NOVA
               </h2>
-              <p className="pt-6 text-2xl">
+              <p className="mx-auto w-2/3 lg:pt-6 text-lg lg:text-2xl">
                 AI, 클라우드, ERP부터 산업 특화 솔루션까지 비즈니스 혁신의 A to
                 Z를 완성합니다.
               </p>
@@ -820,10 +808,10 @@ export default function Page() {
                 </div>
 
                 <div className="relative p-6 text-white transition-colors duration-500 group-hover:text-neutral-900 group-focus-within:text-neutral-900 lg:p-8">
-                  <strong className="block text-3xl font-bold lg:text-4xl">
+                  <strong className="block md:text-3xl font-bold lg:text-4xl">
                     AI
                   </strong>
-                  <p className="mt-4 text-base font-medium lg:text-lg">
+                  <p className="lg:mt-4 text-sm font-medium lg:text-lg">
                     AI SOLUTION을 통한 비지니스 원스톱
                   </p>
                 </div>
@@ -844,10 +832,10 @@ export default function Page() {
                 </div>
 
                 <div className="relative p-6 text-white transition-colors duration-500 group-hover:text-neutral-900 group-focus-within:text-neutral-900 lg:p-8">
-                  <strong className="block text-3xl font-bold lg:text-4xl">
+                  <strong className="block md:text-3xl font-bold lg:text-4xl">
                     ERP
                   </strong>
-                  <p className="mt-4 text-base font-medium lg:text-lg">
+                  <p className="lg:mt-4 text-sm font-medium lg:text-lg">
                     안정적인 운영과 개발 고도화
                   </p>
                 </div>
@@ -868,10 +856,10 @@ export default function Page() {
                 </div>
 
                 <div className="relative p-6 text-white transition-colors duration-500 group-hover:text-neutral-900 group-focus-within:text-neutral-900 lg:p-8">
-                  <strong className="block text-3xl font-bold lg:text-4xl">
+                  <strong className="block md:text-3xl font-bold lg:text-4xl">
                     CLOUD
                   </strong>
-                  <p className="mt-4 text-base font-medium lg:text-lg">
+                  <p className="lg:mt-4 text-sm font-medium lg:text-lg">
                     세계 시장을 향한 글로벌 클라우드
                   </p>
                 </div>
@@ -892,10 +880,10 @@ export default function Page() {
                 </div>
 
                 <div className="relative p-6 text-white transition-colors duration-500 group-hover:text-neutral-900 group-focus-within:text-neutral-900 lg:p-8">
-                  <strong className="block text-3xl font-bold lg:text-4xl">
+                  <strong className="block md:text-3xl font-bold lg:text-4xl">
                     Global
                   </strong>
-                  <p className="mt-4 text-base font-medium lg:text-lg">
+                  <p className="lg:mt-4 text-sm font-medium lg:text-lg">
                     AWS 관리형 해외 법인 설림
                   </p>
                 </div>
@@ -916,10 +904,10 @@ export default function Page() {
                 </div>
 
                 <div className="relative p-6 text-white transition-colors duration-500 group-hover:text-neutral-900 group-focus-within:text-neutral-900 lg:p-8">
-                  <strong className="block text-3xl font-bold lg:text-4xl">
+                  <strong className="block md:text-3xl font-bold lg:text-4xl">
                     Share
                   </strong>
-                  <p className="mt-4 text-base font-medium lg:text-lg">
+                  <p className="lg:mt-4 text-sm font-medium lg:text-lg">
                     매출 분석 업그레이드 구축
                   </p>
                 </div>
@@ -940,10 +928,10 @@ export default function Page() {
                 </div>
 
                 <div className="relative p-6 text-white transition-colors duration-500 group-hover:text-neutral-900 group-focus-within:text-neutral-900 lg:p-8">
-                  <strong className="block text-3xl font-bold lg:text-4xl">
+                  <strong className="block md:text-3xl font-bold lg:text-4xl">
                     Platform
                   </strong>
-                  <p className="mt-4 text-base font-medium lg:text-lg">
+                  <p className="lg:mt-4 text-sm font-medium lg:text-lg">
                     사용자 친화적인 프로그램 셋팅
                   </p>
                 </div>
@@ -1554,13 +1542,7 @@ export default function Page() {
 
           <div className="mt-8 border-t border-neutral-200 pt-8">
             <div className="font-bold tracking-tight flex items-center gap-2 text-black">
-              <svg
-                width="40"
-                height="40"
-                viewBox="0 0 20 20"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-              >
+              <svg width="40" height="40" viewBox="0 0 20 20" fill="none">
                 <path
                   d="M19.9611 5.27485C19.9611 5.27485 19.95 5.23043 19.9389 5.20822C19.9167 5.13604 19.8889 5.06941 19.85 5.00833C19.8389 4.99167 19.8333 4.97501 19.8222 4.95836C19.7722 4.88062 19.7167 4.81399 19.6556 4.75291C19.6389 4.73626 19.6222 4.72515 19.6056 4.71405C19.55 4.66408 19.4889 4.62521 19.4222 4.58634C19.4111 4.58079 19.4 4.56968 19.3889 4.56413L10.4944 0.116602C10.1833 -0.0388673 9.81667 -0.0388673 9.50556 0.116602L0.611111 4.55858C0.611111 4.55858 0.588889 4.57524 0.577778 4.58079C0.511111 4.61966 0.45 4.65852 0.394444 4.70849C0.377778 4.7196 0.361111 4.73071 0.35 4.74736C0.283333 4.80844 0.227778 4.87507 0.177778 4.9528C0.166667 4.96946 0.161111 4.98612 0.15 5.00278C0.111111 5.06385 0.0833333 5.13048 0.0611111 5.20266C0.0555556 5.22487 0.0444444 5.24708 0.0388889 5.26929C0.0166667 5.35813 0 5.44697 0 5.54692V14.4475C0 14.864 0.238889 15.2471 0.611111 15.4359L9.50556 19.8778C9.50556 19.8778 9.52222 19.8834 9.53333 19.889C9.58333 19.9112 9.63889 19.9334 9.7 19.95C9.72222 19.9556 9.73889 19.9667 9.76111 19.9722C9.83889 19.9889 9.91667 20 10 20C10.0833 20 10.1611 19.9889 10.2389 19.9722C10.2611 19.9722 10.2833 19.9611 10.3 19.95C10.3556 19.9334 10.4111 19.9167 10.4667 19.889C10.4778 19.889 10.4833 19.8834 10.4944 19.8778L19.3889 15.4359C19.7667 15.2471 20 14.864 20 14.4475V5.55247C20 5.45808 19.9833 5.36369 19.9611 5.2804V5.27485ZM10 2.34314L16.4167 5.55247L10 8.7618L3.58333 5.55247L10 2.34314ZM2.21667 7.34037L8.89445 10.6774V17.1016L2.21667 13.7646V7.34037ZM11.1111 17.1016V10.6774L17.7889 7.34037V13.7646L11.1111 17.1016Z"
                   fill="url(#paint0_linear_159_2)"
