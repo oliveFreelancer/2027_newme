@@ -13,7 +13,7 @@ export function BoardList({ boardId, board }) {
       {/* 개수 + 검색 (모양만) */}
       <div className="flex flex-wrap items-center justify-between gap-4 pb-4">
         <p>
-          전체 <strong className="text-[#14463a]">{total}</strong>건
+          전체 <strong className="text-[#602AEA]">{total}</strong>건
         </p>
         <form role="search" className="flex">
           <label htmlFor="board-search" className="sr-only">
@@ -101,7 +101,7 @@ export function BoardList({ boardId, board }) {
       <nav aria-label="페이지" className="flex justify-center gap-1 pt-10">
         <span
           aria-current="page"
-          className="flex size-10 items-center justify-center rounded bg-[#14463a] font-bold text-white"
+          className="flex size-10 items-center justify-center rounded bg-[#602AEA] font-bold text-white"
         >
           1
         </span>

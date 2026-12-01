@@ -24,17 +24,17 @@ export function SiteFooter() {
           {/* globals.css 의 ul 초기화 때문에 ul 에 mb 를 주면 안 먹어서, 아래 요소에 mt */}
           <address className="mt-5 space-y-1.5 leading-relaxed not-italic">
             <p>
-              Tel : [000-000-0000]{" "}
+              Tel : 038-1022-3109
               <span className="mx-3 text-neutral-500">|</span> E-mail :
-              [mail@society.org]
+              mail@society.org
             </p>
             <p>
-              상호명 : {SITE.name}{" "}
-              <span className="mx-3 text-neutral-500">|</span> 대표자 : [이름]
+              상호명 : {SITE.name}
+              <span className="mx-3 text-neutral-500">|</span> 대표자 : 김동희
               <span className="mx-3 text-neutral-500">|</span> 사업자등록번호 :
-              [000-00-00000]
+              32038-1022-3109
             </p>
-            <p>[(우편번호) 주소]</p>
+            <p>세종특별자치시 분당시 192 선원7길, 460호 (우편번호: 304102)</p>
           </address>
           <p className="mt-3">
             COPYRIGHT © 2026 {SITE.nameEn} ALL RIGHTS RESERVED.

@@ -60,7 +60,7 @@ export function BoardDetail({ boardId, post, newer, older }) {
       <div className="flex justify-center pt-10">
         <Link
           href={base}
-          className="rounded bg-neutral-900 px-10 py-3 font-bold text-white hover:bg-[#14463a]"
+          className="rounded bg-neutral-900 px-10 py-3 font-bold text-white hover:bg-[#602AEA]"
         >
           목록
         </Link>

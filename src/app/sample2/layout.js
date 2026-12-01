@@ -23,7 +23,7 @@ export default function Sample2Layout({ children }) {
       <a
         href="#main"
         aria-label="맨 위로"
-        className="fixed right-4 bottom-4 z-30 flex size-12 items-center justify-center rounded-full bg-[#14463a] text-white shadow-lg lg:right-8 lg:bottom-8"
+        className="fixed right-4 bottom-4 z-30 flex size-12 items-center justify-center rounded-full bg-[#602AEA] text-white shadow-lg lg:right-8 lg:bottom-8"
       >
         <ArrowUp className="size-5" />
       </a>

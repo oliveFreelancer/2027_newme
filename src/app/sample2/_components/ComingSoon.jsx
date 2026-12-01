@@ -9,7 +9,7 @@ export function ComingSoon() {
       <p className="mt-2 text-neutral-500">곧 내용을 채워 넣을게요.</p>
       <Link
         href={SITE.base}
-        className="mt-8 inline-block rounded-full bg-[#14463a] px-6 py-3 font-bold text-white hover:bg-[#0f3329]"
+        className="mt-8 inline-block rounded-full bg-[#602AEA] px-6 py-3 font-bold text-white hover:bg-[#4B1FC2]"
       >
         메인으로
       </Link>

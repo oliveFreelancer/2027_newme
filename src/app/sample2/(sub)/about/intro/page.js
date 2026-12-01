@@ -24,22 +24,22 @@ export default function AboutIntroPage() {
         </h3>
         <ul className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           <li className="rounded-xl border border-neutral-200 p-6">
-            <p className="font-bold text-[#14463a]">01</p>
+            <p className="font-bold text-[#602AEA]">01</p>
             <p className="mt-2 text-lg font-bold">[학술대회 개최]</p>
             <p className="mt-2 text-neutral-600">[설명]</p>
           </li>
           <li className="rounded-xl border border-neutral-200 p-6">
-            <p className="font-bold text-[#14463a]">02</p>
+            <p className="font-bold text-[#602AEA]">02</p>
             <p className="mt-2 text-lg font-bold">[학회지 발간]</p>
             <p className="mt-2 text-neutral-600">[설명]</p>
           </li>
           <li className="rounded-xl border border-neutral-200 p-6">
-            <p className="font-bold text-[#14463a]">03</p>
+            <p className="font-bold text-[#602AEA]">03</p>
             <p className="mt-2 text-lg font-bold">[국제 교류]</p>
             <p className="mt-2 text-neutral-600">[설명]</p>
           </li>
           <li className="rounded-xl border border-neutral-200 p-6">
-            <p className="font-bold text-[#14463a]">04</p>
+            <p className="font-bold text-[#602AEA]">04</p>
             <p className="mt-2 text-lg font-bold">[연구 지원]</p>
             <p className="mt-2 text-neutral-600">[설명]</p>
           </li>

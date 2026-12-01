@@ -11,15 +11,10 @@ import {
   ChevronLeft,
   ChevronRight,
   FileClock,
-  FileText,
-  FileUp,
   Folder,
   Pause,
   Play,
   Plus,
-  Search,
-  ShieldCheck,
-  UserPlus,
 } from "lucide-react";
 
 const banners = [
@@ -46,55 +41,45 @@ const banners = [
   },
 ];
 const BANNER_DELAY = 5000;
-
-// 역대학술대회 포스터 (public/images, 세로 3:4 비율 권장)
-// - title: 포스터에 적힌 글자를 그대로 (화면낭독기가 이 글을 읽어줌)
 const posters = [
   {
     id: 1,
     src: "/images/img21.png",
-    title: "Korean Journal Newspaper Association Program Posting, 2026.12.11 ~ 2026.12.14",
+    title: "Korean Journal Newspaper Association Program Posting",
   },
   {
     id: 2,
-    src: "/images/img21.png",
-    title: "[2025 추계학술대회 포스터]",
+    src: "/images/img22.png",
+    title: "세계 역술 지식 학회 논문",
   },
   {
     id: 3,
-    src: "/images/img21.png",
-    title: "[2025 춘계학술대회 포스터]",
-  },
-  {
-    id: 4,
-    src: "/images/img21.png",
-    title: "[2024 국제학술대회 포스터]",
+    src: "/images/img23.png",
+    title: "연구 역술 학회 논문",
   },
 ];
-const POSTER_DELAY = 4000; // 다음 포스터로 넘어가는 시간 (ms)
-
-// 메인 게시판 탭: _data/boards.js 의 게시판들 (각 최신 3개)
+const POSTER_DELAY = 3000; // 다음 포스터로 넘어가는 시간 (ms)
 const boardTabs = Object.entries(boards).map(([id, board]) => ({ id, label: board.label }));
 
 const quickLinks = [
-  { label: "학술지 검색", Icon: Search },
-  { label: "논문투고시스템", Icon: FileUp },
-  { label: "회원가입", Icon: UserPlus },
-  { label: "초록접수", Icon: FileText },
-  { label: "연구윤리규정", Icon: ShieldCheck },
+  { label: "학술지 검색", src: "/images/quick-search.png" },
+  { label: "논문투고시스템", src: "/images/quick-upload.png" },
+  { label: "회원가입", src: "/images/quick-join.png" },
+  { label: "초록접수", src: "/images/quick-abstract.png" },
+  { label: "연구윤리규정", src: "/images/quick-ethics.png" },
 ];
 
 const galleries = [
-  { title: "[2026 춘계학술대회]", date: "2026-07-01" },
-  { title: "[2025 국제학술대회]", date: "2026-01-26" },
-  { title: "[2025 추계학술대회]", date: "2026-01-15" },
-  { title: "[워크숍]", date: "2025-12-10" },
+  { title: "제 3회 France-Korea Joint Phisidcal", date: "2026-11-01", src: "/images/img17.jpg"},
+  { title: "2026 양평 기술 워크숍", date: "2026-08-26", src:"/images/img19.png"},
+  { title: "2026 ICAKKL && DJK 산업협력 학회", date: "2026-06-03", src:"/images/img17.png"},
+  { title: "2026 하계 2분기 워크숍", date: "2026-05-10", src:"/images/img24.png"},
 ];
 
 const journals = [
-  { title: "[학회지 1]", desc: "[Journal of ○○ Society]" },
-  { title: "[학회지 2]", desc: "[○○ Journal]" },
-  { title: "[학회지 3]", desc: "[Journal of International ○○]" },
+  { title: "연구 역술 학회 논문", desc: "Journal of ARG Society", src: "/images/img22.png" },
+  { title: "세계 역술 지식 학문지", desc: "Global hIS Journal", src: "/images/img23.png" },
+  { title: "Korean Journal Newspaper", desc: "Journal of International", src: "/images/img21.png" },
 ];
 
 const events = [
@@ -105,10 +90,10 @@ const events = [
 ];
 
 const archives = [
-  { label: "초록집", count: "[33]", unit: "권" },
-  { label: "학회지", count: "[267]", unit: "호" },
-  { label: "소식지", count: "[66]", unit: "호" },
-  { label: "가이드북", count: "[26]", unit: "권" },
+  { label: "초록집", count: "33", unit: "권" },
+  { label: "학회지", count: "267", unit: "호" },
+  { label: "소식지", count: "66", unit: "호" },
+  { label: "가이드북", count: "26", unit: "권" },
 ];
 
 /* ------------------------------------------------------------------ */
@@ -353,15 +338,20 @@ export default function Sample2Page() {
             {/* 바로가기 */}
             <div className="mt-8 rounded-2xl border overflow-hidden">
               <ul className="grid grid-cols-2 gap-y-8 sm:grid-cols-3 lg:grid-cols-5">
-                {quickLinks.map(({ label, Icon }) => (
+                {quickLinks.map(({ label, src }) => (
                   <li key={label}>
+                    {/* 컬러 아이콘이 보라 배경에 묻히지 않게 hover 는 연한 보라 + 보라 글씨 */}
                     <a
                       href="#"
-                      className="px-4 py-12 group flex flex-col items-center gap-4 hover:bg-[#602AEA] hover:text-white"
+                      className="px-4 py-8 group flex flex-col items-center gap-4 transition-colors hover:bg-[#602AEA]/8 hover:text-[#602AEA]"
                     >
-                      <span className="text-[#602AEA] transition-transform group-hover:-translate-y-1 group-hover:text-white">
-                        <Icon className="size-9" strokeWidth={1.5} />
-                      </span>
+                      <Image
+                        src={src}
+                        alt=""
+                        width={52}
+                        height={52}
+                        className="size-14 transition-transform group-hover:-translate-y-1"
+                      />
                       <span className="font-bold">{label}</span>
                     </a>
                   </li>
@@ -418,7 +408,6 @@ export default function Sample2Page() {
                         : "pointer-events-none opacity-0"
                     }`}
                   >
-                    {/* 포스터 내용은 위 aria-label 로 읽어주므로 alt 는 비움 */}
                     <Image
                       src={poster.src}
                       alt=""
@@ -435,7 +424,7 @@ export default function Sample2Page() {
                 type="button"
                 aria-label="이전 포스터"
                 onClick={goPrevPoster}
-                className="absolute top-[calc(50%+1rem)] -left-5 flex size-11 -translate-y-1/2 items-center justify-center rounded-full bg-[#253445] text-white shadow-lg hover:bg-[#602AEA]"
+                className="absolute top-[calc(50%+1rem)] -left-5 flex size-11 -translate-y-1/2 items-center justify-center rounded-full bg-neutral-100 text-neutral-700 shadow-lg hover:bg-[#602AEA] hover:text-white"
               >
                 <ChevronLeft className="size-6" />
               </button>
@@ -443,7 +432,7 @@ export default function Sample2Page() {
                 type="button"
                 aria-label="다음 포스터"
                 onClick={goNextPoster}
-                className="absolute top-[calc(50%+1rem)] -right-5 flex size-11 -translate-y-1/2 items-center justify-center rounded-full bg-[#253445] text-white shadow-lg hover:bg-[#602AEA]"
+                className="absolute top-[calc(50%+1rem)] -right-5 flex size-11 -translate-y-1/2 items-center justify-center rounded-full bg-neutral-100 text-neutral-700 shadow-lg hover:bg-[#602AEA] hover:text-white"
               >
                 <ChevronRight className="size-6" />
               </button>
@@ -468,16 +457,22 @@ export default function Sample2Page() {
               <ul className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
                 {galleries.map((item) => (
                   <li key={item.title}>
-                    <a href="#" className="group block text-center">
-                      <span className="flex aspect-[3/2] items-center justify-center overflow-hidden rounded-lg bg-neutral-200 text-neutral-400 transition-transform group-hover:scale-[1.02]">
-                        [사진]
+                    <a href="#" className="group block">
+                      <span className="relative block aspect-[3/2] overflow-hidden rounded-lg bg-neutral-200 transition-transform group-hover:scale-[1.02]">
+                        <Image
+                          src={item.src}
+                          alt=""
+                          fill
+                          sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                          className="object-cover"
+                        />
                       </span>
                       <span className="mt-4 block group-hover:underline">
                         {item.title}
                       </span>
                       <time
                         dateTime={item.date}
-                        className="mt-1 block text-neutral-500"
+                        className="block text-neutral-500 text-sm"
                       >
                         {item.date}
                       </time>
@@ -505,15 +500,21 @@ export default function Sample2Page() {
                   key={journal.title}
                   className="flex gap-6 rounded-lg border border-neutral-200 bg-white p-6 transition-shadow hover:shadow-xl"
                 >
-                  <span className="flex aspect-[3/4] w-24 shrink-0 items-center justify-center bg-neutral-200 text-neutral-400 shadow-[6px_6px_0_rgb(0_0_0/0.12)]">
-                    [표지]
+                  <span className="relative flex aspect-[3/4] w-24 shrink-0 items-center justify-center bg-neutral-200 text-neutral-400 shadow-[6px_6px_0_rgb(0_0_0/0.12)]">
+                  <Image
+                          src={journal.src}
+                          alt={journal.title}
+                          fill
+                          sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw"
+                          className="object-cover"
+                        />
                   </span>
                   <div className="flex flex-col">
                     <h3 className="text-xl font-bold">{journal.title}</h3>
                     <p className="mt-2 text-neutral-600">{journal.desc}</p>
                     <a
                       href="#"
-                      className="mt-auto inline-flex items-center gap-2 self-start rounded bg-neutral-400 px-4 py-2 text-white hover:bg-[#602AEA]"
+                      className="mt-auto inline-flex items-center gap-2 self-start rounded-2xl bg-neutral-200 px-4 py-2 text-sm hover:bg-[#602AEA] hover:text-white"
                     >
                       사이트 바로가기 <ChevronRight className="size-4" />
                     </a>
@@ -538,7 +539,7 @@ export default function Sample2Page() {
                       <span className="text-lg font-bold">{label}</span>
                       <a
                         href="#"
-                        className="border border-neutral-400 px-4 py-1.5 text-neutral-600 hover:border-neutral-900 hover:text-neutral-900"
+                        className="px-4 py-1.5 rounded-2xl bg-neutral-200 px-4 py-2 text-sm hover:bg-[#602AEA] hover:text-white"
                       >
                         바로가기 <span className="sr-only">: {label}</span>
                       </a>

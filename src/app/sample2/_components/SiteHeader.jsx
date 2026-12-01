@@ -291,7 +291,7 @@ export function SiteHeader() {
             <div className="grid grid-cols-2 gap-3 px-5">
               <a
                 href="#"
-                className="flex items-center justify-center gap-1.5 rounded-lg bg-[#f5c400] py-3 font-bold"
+                className="flex items-center justify-center gap-1.5 rounded-lg bg-[#602AEA] py-3 font-bold text-white"
               >
                 <Power className="size-4" /> 로그인
               </a>
@@ -342,7 +342,7 @@ export function SiteHeader() {
                                           ? "page"
                                           : undefined
                                       }
-                                      className={`block py-1 ${pathname === link.href ? "font-bold text-[#14463a]" : ""}`}
+                                      className={`block py-1 ${pathname === link.href ? "font-bold text-[#602AEA]" : ""}`}
                                     >
                                       {link.label}
                                     </Link>

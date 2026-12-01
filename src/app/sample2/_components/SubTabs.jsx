@@ -26,7 +26,7 @@ export function SubTabs() {
                     aria-current={isActive ? "true" : undefined}
                     className={`block border-b-2 px-5 py-4 text-lg transition-colors ${
                       isActive
-                        ? "border-[#14463a] font-bold text-[#14463a]"
+                        ? "border-[#602AEA] font-bold text-[#602AEA]"
                         : "border-transparent text-neutral-500 hover:text-neutral-900"
                     }`}
                   >
@@ -51,7 +51,7 @@ export function SubTabs() {
                     aria-current={isActive ? "page" : undefined}
                     className={`block rounded-full border px-4 py-1.5 transition-colors ${
                       isActive
-                        ? "border-[#14463a] bg-[#14463a] text-white"
+                        ? "border-[#602AEA] bg-[#602AEA] text-white"
                         : "border-neutral-300 text-neutral-600 hover:border-neutral-900 hover:text-neutral-900"
                     }`}
                   >
